@@ -14,10 +14,10 @@ Remember, it's self-paced so feel free to take a break! ☕️
 
 ## Running tests
 
-Install the development dependencies and run the test suite:
+Install the dependencies and run the test suite:
 
 ```bash
-pip install -r requirements-dev.txt
+pip install -r requirements.txt
 python -m pytest
 ```
 
